@@ -19,14 +19,22 @@
       "fail": 5
     },
     "valid_evaluation_facts_total": 70491,
+    "valid_evaluation_source_breakdown": {
+      "T-REx": 63035,
+      "zsRE": 7456
+    },
     "valid_evaluation_queries_total": 281964,
     "unique_reverse_keys_valid": 38807,
     "single_valued_inverse_facts_valid": 31563,
     "multi_valued_inverse_facts_valid": 38928,
+    "two_way_single_valued_facts_valid": 31311,
     "multi_valued_inverse_ratio_valid": 0.5522,
-    "sample_release_file": "data/crab_bidirectional_facts_sample_2400.jsonl",
-    "sample_release_facts_total": 2400,
-    "sample_release_facts_per_relation": 50
+    "full_benchmark_file": "data/crab_bidirectional_benchmark_full.jsonl.gz",
+    "full_benchmark_facts_total": 70491,
+    "full_benchmark_queries_total": 281964,
+    "sample_preview_file": "data/crab_bidirectional_facts_sample_2400.jsonl",
+    "sample_preview_facts_total": 2400,
+    "sample_preview_facts_per_relation": 50
   },
   "relations": [
     {

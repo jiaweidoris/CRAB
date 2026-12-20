@@ -133,7 +133,7 @@ In the table below, `{a}` denotes the `subject` entity and `{b}` denotes the `ob
 
 For complementary one-to-many evaluation (`Table 5` & `Table 6`), valid answer sets are constructed strictly from verified benchmark triples without introducing unverified external guesses:
 
-1. **Verified Knowledge-Base Triple Foundation**: Candidate entities are aggregated exclusively from the `70,491` query-complete valid evaluation triples derived from entity-aligned `T-REx` and `zsRE` across the 100% manually reviewed 48 reversible relation schemas (`38,807` unique reverse keys: `31,563` single-valued and `38,928` multi-valued inverse facts).
+1. **Verified Knowledge-Base Triple Foundation**: Candidate entities are aggregated exclusively from the `70,491` query-complete valid evaluation triples derived from entity-aligned `T-REx` and `zsRE` across the 100% manually verified 48 reversible relation schemas (`38,807` unique reverse keys: `31,563` single-valued and `38,928` multi-valued inverse facts).
 2. **Manually Verified Deterministic Symmetric & Reciprocal Completion**:
    - `mother` / `father` $\Rightarrow$ `child`: `(s, mother|father, o)` deterministically completes `(o, child, s)`;
    - Uniquely evidenced `child` $\Rightarrow$ `mother` / `father`: `(s, child, o)` completes `(o, role, s)` **if and only if** `s` has a single unambiguous parental role (`mother` or `father`) attested in the corpus;
